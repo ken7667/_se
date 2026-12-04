@@ -1,0 +1,10 @@
+name = "my_proofs"
+version = "0.1.0"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "minilib"
+path = "../lean-minilib"
+
+[[lean_lib]]
+name = "Proofs"

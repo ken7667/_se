@@ -1,0 +1,36 @@
+'MyProofs.imp_self' does not depend on any axioms
+'MyProofs.modus_ponens' does not depend on any axioms
+'MyProofs.chain' does not depend on any axioms
+'MyProofs.swap_args' does not depend on any axioms
+'MyProofs.curry' does not depend on any axioms
+'MyProofs.chain_minilib' does not depend on any axioms
+'MyProofs.and_swap' does not depend on any axioms
+'MyProofs.or_swap' does not depend on any axioms
+'MyProofs.and_comm_iff' does not depend on any axioms
+'MyProofs.or_comm_iff' does not depend on any axioms
+'MyProofs.and_or_distrib' does not depend on any axioms
+'MyProofs.not_or_iff' does not depend on any axioms
+'MyProofs.iff_refl' does not depend on any axioms
+'MyProofs.iff_trans' does not depend on any axioms
+'MyProofs.from_false' does not depend on any axioms
+'MyProofs.both_ways' does not depend on any axioms
+'MyProofs.contra' does not depend on any axioms
+'MyProofs.dne'' depends on axioms: [Minilib.em]
+'MyProofs.not_and_to_or' depends on axioms: [Minilib.em]
+'MyProofs.peirce' depends on axioms: [Minilib.em]
+'MyProofs.excluded_middle' depends on axioms: [Minilib.em]
+'MyProofs.add_zero_all' does not depend on any axioms
+'MyProofs.exists_square_four' does not depend on any axioms
+'MyProofs.exists_weaken' does not depend on any axioms
+'MyProofs.forall_exists_bigger' does not depend on any axioms
+'MyProofs.not_exists_biggest' does not depend on any axioms
+'MyProofs.not_exists_iff' does not depend on any axioms
+'MyProofs.counterexample' depends on axioms: [Minilib.em]
+'MyProofs.zero_add'' does not depend on any axioms
+'MyProofs.double_eq' depends on axioms: [propext, Quot.sound]
+'MyProofs.double_double' depends on axioms: [propext, Quot.sound]
+'MyProofs.two_is_prime' depends on axioms: [propext, Quot.sound]
+'MyProofs.primes_unbounded' depends on axioms: [propext, Minilib.em, Quot.sound]
+'MyProofs.bezout_demo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MyProofs.euclid_lemma_reuse' depends on axioms: [propext, Quot.sound]
+'MyProofs.prime_gt_hundred' depends on axioms: [propext, Minilib.em, Quot.sound]
