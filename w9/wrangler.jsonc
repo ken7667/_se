@@ -7,7 +7,7 @@
 		{
 			"binding": "DB",
 			"database_name": "pulseboard-db",
-			"database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+			"database_id": "70849eec-0444-4673-8107-91111b338051"
 		}
 	],
 	"assets": {
