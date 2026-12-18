@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PulseBoard 習慣打卡板</title>
+  <meta name="description" content="一個部署在 Cloudflare 上的輕量習慣追蹤看板，用 D1 記錄每日打卡。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+  <div class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">CLOUDFLARE WORKERS + D1</p>
+        <h1>PulseBoard <span class="accent">習慣打卡板</span></h1>
+        <p class="sub">用一個小看板追蹤每天的習慣。資料存在 D1，前後端都跑在 Cloudflare 邊緣。</p>
+      </div>
+      <div class="space-card">
+        <label for="spaceInput">你的看板代號</label>
+        <div class="space-row">
+          <input id="spaceInput" maxlength="32" placeholder="例如: ken2026" spellcheck="false" />
+          <button id="loadSpaceBtn" class="btn secondary">切換</button>
+        </div>
+        <p class="hint">知道代號的人可共用同一個看板。建議用自己才知道的代號。</p>
+      </div>
+    </header>
+
+    <section class="stats" id="stats">
+      <div class="stat"><div class="stat-num" id="statHabits">0</div><div class="stat-label">追蹤習慣</div></div>
+      <div class="stat"><div class="stat-num" id="statToday">0%</div><div class="stat-label">今日完成率</div></div>
+      <div class="stat"><div class="stat-num" id="statChecks">0</div><div class="stat-label">7 天打卡數</div></div>
+      <div class="stat"><div class="stat-num" id="statBest">0</div><div class="stat-label">最長連續</div></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>本週節奏</h2>
+          <p class="muted">點擊格子即可打卡 / 取消。日期以 UTC 為準。</p>
+        </div>
+        <div class="add-row">
+          <input id="habitName" maxlength="40" placeholder="新增習慣，例如：閱讀 20 分鐘" />
+          <input id="habitColor" type="color" value="#4f8cff" title="顏色" />
+          <button id="addHabitBtn" class="btn primary">＋ 新增</button>
+        </div>
+      </div>
+
+      <div id="msg" class="msg" aria-live="polite"></div>
+      <div class="table-wrap">
+        <table class="board" id="boardTable">
+          <thead id="boardHead"></thead>
+          <tbody id="boardBody">
+            <tr><td class="empty">載入中…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>PulseBoard</span>
+      <span class="dot">·</span>
+      <span>Built on Cloudflare Workers / Pages Assets / D1</span>
+      <span class="dot">·</span>
+      <a id="shareLink" href="#">複製此看板連結</a>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
